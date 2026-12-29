@@ -296,7 +296,7 @@ class MainActivity : AppCompatActivity() {
 
         val skipped = parts.size - valid.size
         if (skipped > 0) {
-            toast("주소 ${valid.size}개를 저장했어요. 형식이 맞지 않는 $skipped개는 건너뛰었어요.")
+            toast("주소 ${valid.size}개를 저장했어요. 형식이 맞지 않는 ${skipped}개는 건너뛰었어요.")
         } else {
             toast("주소 ${valid.size}개를 저장했어요.")
         }
